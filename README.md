@@ -165,9 +165,9 @@ The results of the last daily run of the regression tests:
 
 | Test cases | Mapped | TP  | FP  | TN  | FN  | Precision | Recall  | False positive rate |
 | ---------- | ------ | --- | --- | --- | --- | --------- | ------- | ------------------- |
-| 1194       | 850    | 207 | 0   | 574 | 69  | 100.00 %  | 75.00 % | 0.00 %              |
+| 1196       | 850    | 207 | 0   | 574 | 69  | 100.00 %  | 75.00 % | 0.00 %              |
 
-344 test cases belong to ACT rules without a mapped check, 0 test cases errored.
+346 test cases belong to ACT rules without a mapped check, 0 test cases errored.
 
 <!-- act-benchmark:end -->
 
@@ -179,9 +179,9 @@ The results of the last daily run of the regression tests:
 
 |                   | axe-core only | Full audit |
 | ----------------- | ------------- | ---------- |
-| testcases         | 1194          | 1194       |
+| testcases         | 1196          | 1196       |
 | mappedTestcases   | 798           | 850        |
-| unmappedTestcases | 396           | 344        |
+| unmappedTestcases | 398           | 346        |
 | erroredTestcases  | 0             | 0          |
 | TP                | 184           | 207        |
 | FP                | 2             | 0          |
